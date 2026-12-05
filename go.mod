@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/Agent-Hellboy/mcp-auth/auth-client/go v0.4.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
